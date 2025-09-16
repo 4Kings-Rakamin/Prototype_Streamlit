@@ -6,7 +6,7 @@ from datetime import datetime
 
 # ================== Konfigurasi Halaman ==================
 st.set_page_config(
-    page_title="TemanHire Hiring Decision Predictor",
+    page_title="(Archived) Visit TemanHire.com for full product ✨",
     page_icon="✨",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -43,12 +43,12 @@ with st.sidebar:
 st.markdown(
     """
     <h1>
-        <span style="color:#000000;">Hiring Prediction by Teman</span><span style="color:#0097b2;">Hire.</span>
+        <span style="color:#000000;">(Archived) Visit TemanHire.com for full Product</span>
     </h1>
     """,
     unsafe_allow_html=True
 )
-st.caption("Input kandidat & dapatkan prediksi keputusan hiring secara instan.")
+st.caption("Prototype ini sudah tidak lagi digunakan. Silakan kunjungi TemanHire.com untuk produk lengkapnya.", unsafe_allow_html=True)
 
 
 # ================== Load Artefak ==================
